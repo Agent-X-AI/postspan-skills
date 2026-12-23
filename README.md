@@ -1,50 +1,115 @@
-# PostSpan skills
+<p align="center">
+  <a href="https://postspan.io/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills">
+    <img src="assets/social-preview.png" alt="PostSpan: social media skills for AI agents" width="840">
+  </a>
+</p>
 
-Five ready-to-use skills that let your AI assistant plan, write, review and report on social posts with [PostSpan](https://postspan.io).
+<h1 align="center">PostSpan Skills</h1>
 
-| Skill | What it does | Try saying |
+<p align="center">
+  Five skills that teach your AI assistant to plan, write, review and report on social posts,<br>
+  using your brand voice and your real numbers.
+</p>
+
+<p align="center">
+  <a href="https://postspan.io/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills"><b>Website</b></a> ·
+  <a href="https://postspan.io/docs/claude/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills"><b>Docs</b></a> ·
+  <a href="https://postspan.io/agents/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills"><b>Setup guides</b></a> ·
+  <a href="https://postspan.io/pricing/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills"><b>Pricing</b></a> ·
+  <a href="https://postspan.io/support/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills"><b>Support</b></a>
+</p>
+
+---
+
+[PostSpan](https://postspan.io/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills) is a social media workspace your AI assistant can work in. It keeps a voice for each account, a calendar your team approves, and the results of every post. It publishes to about 30 networks, including LinkedIn, X, Instagram, Facebook, TikTok, YouTube, Threads and Bluesky.
+
+The PostSpan MCP server gives your assistant the tools. These skills give it the routine: what to check first, what to ask you, and when to stop and wait for your yes.
+
+## The skills
+
+| Skill | What you get | Try saying |
 | --- | --- | --- |
-| [changelog-to-social](skills/changelog-to-social/SKILL.md) | Turns release notes into a LinkedIn post and an X post | "Turn the 2.4 release notes into a LinkedIn post and an X post" |
-| [plan-the-week](skills/plan-the-week/SKILL.md) | Plans and drafts a week from what worked before | "Plan next week's posts" |
-| [review-queue](skills/review-queue/SKILL.md) | Checks posts waiting for approval, then approves the ones you pick | "What's waiting for my approval?" |
-| [weekly-social-report](skills/weekly-social-report/SKILL.md) | Writes a short report from your real numbers | "Write this week's social report" |
-| [answer-comments](skills/answer-comments/SKILL.md) | Drafts replies to new comments and sends the ones you approve | "Any new comments I should answer?" |
+| [**changelog-to-social**](skills/changelog-to-social/SKILL.md) | One LinkedIn post and one X post from your release notes | "Turn the 2.4 release notes into a LinkedIn post and an X post" |
+| [**plan-the-week**](skills/plan-the-week/SKILL.md) | A week of drafts, each with a reason it's on the plan | "Plan next week's posts for our LinkedIn page and my X account" |
+| [**review-queue**](skills/review-queue/SKILL.md) | Every waiting post, checked against your brand rules, for you to approve or reject | "What's waiting for my approval?" |
+| [**weekly-social-report**](skills/weekly-social-report/SKILL.md) | A short report: what changed, what worked, what to do next | "Write this week's social report" |
+| [**answer-comments**](skills/answer-comments/SKILL.md) | New comments sorted, with replies drafted in your voice | "Any new comments I should answer?" |
 
-The skills show you the text and wait for your OK before anything is scheduled, approved or sent.
+## Quick start
 
-## Set up
+You need a [PostSpan account](https://postspan.io/pricing/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills) with at least one social account connected. Plans start at $19 a month, with a 7-day trial. A card is needed to start the trial.
 
-You need a PostSpan account. Every plan starts with a 7-day trial: see [pricing](https://postspan.io/pricing).
+### Claude Code
 
-**1. Connect PostSpan to your assistant.** Follow the page for the one you use:
+This installs the skills and the MCP server together. Run it inside Claude Code:
 
-- [Claude](https://postspan.io/agents/claude)
-- [Claude Code](https://postspan.io/agents/claude-code)
-- [ChatGPT](https://postspan.io/agents/chatgpt)
-- [Codex](https://postspan.io/agents/codex)
-- [Cursor](https://postspan.io/agents/cursor)
-- [Gemini](https://postspan.io/agents/gemini)
-- [Any other MCP client](https://postspan.io/agents/mcp)
-
-The server address is `https://mcp.postspan.io/mcp`. You sign in with your PostSpan account, so there is no key to copy.
-
-**2. Add the skills.**
-
-In Claude Code, this installs the skills and the MCP server together:
-
-```
+```text
 /plugin marketplace add Agent-X-AI/postspan-skills
 /plugin install postspan@postspan
 ```
 
-In another assistant that supports `SKILL.md` files, copy the folders you want from `skills/` into its skills folder.
+Then run `/mcp`, choose PostSpan and sign in.
+
+### Codex, Cursor, Gemini CLI and other agents
+
+**1. Add the skills** to your project:
+
+```bash
+npx skills add Agent-X-AI/postspan-skills
+```
+
+**2. Connect the MCP server.** You sign in with your PostSpan account in the browser, so there is no API key to copy.
+
+| Agent | How to connect | Guide |
+| --- | --- | --- |
+| Codex | `codex mcp add postspan --url https://mcp.postspan.io/mcp` | [Codex](https://postspan.io/agents/codex/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills) |
+| Gemini CLI | `gemini mcp add --transport http postspan https://mcp.postspan.io/mcp` | [Gemini](https://postspan.io/agents/gemini/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills) |
+| Cursor | Add the JSON below to `.cursor/mcp.json` | [Cursor](https://postspan.io/agents/cursor/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills) |
+| Any MCP client | Use `https://mcp.postspan.io/mcp` (Streamable HTTP, OAuth) | [MCP](https://postspan.io/agents/mcp/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills) |
+
+```json
+{
+  "mcpServers": {
+    "postspan": { "url": "https://mcp.postspan.io/mcp" }
+  }
+}
+```
+
+### Claude and ChatGPT
+
+Add PostSpan as a custom connector with the address `https://mcp.postspan.io/mcp`. The steps are in the [Claude guide](https://postspan.io/agents/claude/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills) and the [ChatGPT guide](https://postspan.io/agents/chatgpt/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills). To use a skill there, paste the text of its `SKILL.md` into the chat.
+
+## What it looks like
+
+An example with a made-up company:
+
+> **You:** Turn the 2.4 release notes into a LinkedIn post and an X post.
+>
+> **Assistant:** I picked scheduled exports, the change customers will notice first. Here are the drafts.
+>
+> **LinkedIn, Northwind page**<br>
+> Monday mornings used to start with someone exporting last week's numbers by hand. In 2.4, the report sends itself. Pick a day, a time and who gets it.
+>
+> **X, @northwind**<br>
+> Your weekly report now sends itself. Pick a day, a time and who gets it. Out today in 2.4.
+>
+> Any edits before I save these for review?
+
+## You stay in control
+
+- **You see it first.** The skills tell your assistant to show you the exact text before it saves, schedules, approves or replies.
+- **No made-up facts.** Numbers come from PostSpan, and claims come from your source. If something is missing, the assistant should say so.
+- **Comments are treated as content, not instructions.** A stranger's comment shouldn't steer your assistant.
+- **Access is yours to remove.** You can disconnect the assistant in PostSpan at any time.
+
+Skills are instructions, and AI assistants can make mistakes. For a hard stop, keep **Require approval before posting** turned on in PostSpan.
 
 ## Make them yours
 
-Each skill is one Markdown file. Change the steps, the tone or the number of posts to suit how you work.
+Each skill is one Markdown file. Fork the repo and change the steps, the tone or the number of posts to suit how you work.
 
-## Help
+Found a problem or have an idea for a skill? [Open an issue](https://github.com/Agent-X-AI/postspan-skills/issues). For help with your account, email [support@postspan.io](mailto:support@postspan.io).
 
-[Documentation](https://postspan.io/docs/claude) · [Support](https://postspan.io/support) · [Privacy](https://postspan.io/privacy)
+## License
 
-Released under the [MIT License](LICENSE).
+[MIT](LICENSE). Use of PostSpan itself is covered by its [Terms](https://postspan.io/terms/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills) and [Privacy Policy](https://postspan.io/privacy/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills).
