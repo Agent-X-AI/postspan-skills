@@ -1,0 +1,10 @@
+{
+  "name": "postspan",
+  "version": "1.0.0",
+  "description": "Five social media workflows for PostSpan: changelog to posts, weekly planning, review, reporting and comment replies.",
+  "author": { "name": "PostSpan", "url": "https://postspan.io" },
+  "homepage": "https://postspan.io/agents/claude-code",
+  "privacyPolicyUrl": "https://postspan.io/privacy",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduling", "linkedin", "x", "mcp"]
+}

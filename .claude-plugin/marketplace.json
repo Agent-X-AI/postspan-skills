@@ -1,0 +1,12 @@
+{
+  "name": "postspan",
+  "owner": { "name": "PostSpan", "email": "support@postspan.io" },
+  "description": "Skills for planning, reviewing and publishing social posts with PostSpan.",
+  "plugins": [
+    {
+      "name": "postspan",
+      "source": "./",
+      "description": "Five social media workflows plus the hosted PostSpan MCP server."
+    }
+  ]
+}
