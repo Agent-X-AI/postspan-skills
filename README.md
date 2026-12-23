@@ -87,10 +87,10 @@ An example with a made-up company:
 >
 > **Assistant:** I picked scheduled exports, the change customers will notice first. Here are the drafts.
 >
-> **LinkedIn, Northwind page**
+> **LinkedIn, Northwind page**<br>
 > Monday mornings used to start with someone exporting last week's numbers by hand. In 2.4, the report sends itself. Pick a day, a time and who gets it.
 >
-> **X, @northwind**
+> **X, @northwind**<br>
 > Your weekly report now sends itself. Pick a day, a time and who gets it. Out today in 2.4.
 >
 > Any edits before I save these for review?
