@@ -1,10 +1,11 @@
 {
   "name": "postspan",
-  "version": "1.0.0",
-  "description": "Five social media workflows for PostSpan: changelog to posts, weekly planning, review, reporting and comment replies.",
+  "version": "1.0.1",
+  "description": "Plan, write, review and report on social posts from Claude Code. Five skills plus the hosted PostSpan MCP server.",
   "author": { "name": "PostSpan", "url": "https://postspan.io" },
   "homepage": "https://postspan.io/agents/claude-code",
+  "repository": "https://github.com/Agent-X-AI/postspan-skills",
   "privacyPolicyUrl": "https://postspan.io/privacy",
   "license": "MIT",
-  "keywords": ["social-media", "scheduling", "linkedin", "x", "mcp"]
+  "keywords": ["social-media", "content-calendar", "linkedin", "x", "mcp"]
 }
