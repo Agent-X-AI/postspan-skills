@@ -50,7 +50,17 @@ This installs the skills and the MCP server together. Run it inside Claude Code:
 
 Then run `/mcp`, choose PostSpan and sign in.
 
-### Codex, Cursor, Gemini CLI and other agents
+### Gemini CLI
+
+This installs the skills and the MCP server together:
+
+```bash
+gemini extensions install https://github.com/Agent-X-AI/postspan-skills
+```
+
+Then start Gemini CLI, run `/mcp auth postspan` and sign in.
+
+### Codex, Cursor and other agents
 
 **1. Add the skills** to your project:
 
@@ -63,7 +73,6 @@ npx skills add Agent-X-AI/postspan-skills
 | Agent | How to connect | Guide |
 | --- | --- | --- |
 | Codex | `codex mcp add postspan --url https://mcp.postspan.io/mcp` | [Codex](https://postspan.io/agents/codex/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills) |
-| Gemini CLI | `gemini mcp add --transport http postspan https://mcp.postspan.io/mcp` | [Gemini](https://postspan.io/agents/gemini/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills) |
 | Cursor | Add the JSON below to `.cursor/mcp.json` | [Cursor](https://postspan.io/agents/cursor/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills) |
 | Any MCP client | Use `https://mcp.postspan.io/mcp` (Streamable HTTP, OAuth) | [MCP](https://postspan.io/agents/mcp/?utm_source=github&utm_medium=readme&utm_campaign=postspan-skills) |
 
