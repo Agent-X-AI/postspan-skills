@@ -1,0 +1,11 @@
+{
+  "name": "postspan",
+  "version": "1.0.2",
+  "description": "Plan, write, review and report on social posts from Gemini CLI. Five skills plus the hosted PostSpan MCP server.",
+  "mcpServers": {
+    "postspan": {
+      "url": "https://mcp.postspan.io/mcp",
+      "type": "http"
+    }
+  }
+}
