@@ -6,6 +6,9 @@
 
 <h1 align="center">PostSpan Skills</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-agent-x-ai-postspan-skills-540cd2cd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-agent-x-ai-postspan-skills-540cd2cd)
+
+
 <p align="center">
   Five skills that teach your AI assistant to plan, write, review and report on social posts,<br>
   using your brand voice and your real numbers.
